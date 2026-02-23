@@ -1,0 +1,23 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "command": "uvx ruff@latest check --fix --silent --select ALL . --exit-zero && uvx ruff@latest format . --silent",
+            "group": "build",
+            "label": "Ruff",
+            "presentation": {
+                "clear": true,
+                "close": true,
+                "echo": false,
+                "focus": false,
+                "panel": "shared",
+                "reveal": "silent",
+                "showReuseMessage": false
+            },
+            "problemMatcher": [],
+            "type": "shell"
+        }
+    ]
+}
